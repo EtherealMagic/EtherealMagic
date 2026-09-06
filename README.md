@@ -6,7 +6,7 @@ Estudiante de Ciencia de Datos interesado en programación, desarrollo web y alg
 
 ### [LaTeXito](https://tobiasivangodoy.github.io/LaTeXito/)
 
-Intérprete de texto matemático inspirado en la sintaxis de LaTeX.
+Intérprete de texto matemático inspirado en la sintaxis de LaTeX con estética vaporWave.
 
 ### [Buscaminas](https://tobiasivangodoy.github.io/buscaminas/)
 
