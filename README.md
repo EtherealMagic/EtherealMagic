@@ -1,6 +1,6 @@
 ## "Forever Learning" - Au
 
-Estudiante de Ciencia de Datos interesado en programación, desarrollo web y algoritmos.
+Estudiante de Ciencia de Datos interesado en programación, desarrollo web y de videojuegos.
 
 ## Proyectos destacados
 
@@ -12,6 +12,6 @@ Intérprete de texto matemático inspirado en la sintaxis de LaTeX con estética
 
 Implementación web del clásico juego de Buscaminas, desarrollada desde cero.
 
-### [Natural OM](https://github.com/TobiasIvanGodoy/Full-stack-test)
+### [Natural OM](https://tobiasivangodoy.github.io/NaturalOM_web/)
 
 Aplicación para Android destinada a la gestión de un pequeño negocio.
