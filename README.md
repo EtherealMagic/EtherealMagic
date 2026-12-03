@@ -25,3 +25,13 @@ Proyecto de análisis de datos sobre el acceso a la salud en Argentina, que invo
 ### [Clasificación de imágenes](https://github.com/TobiasIvanGodoy/Clasificacion_de_imagenes)
 
 Proyecto de Machine Learning orientado a la clasificación de imágenes de letras mediante modelos de aprendizaje supervisado, utilizando Python, pandas y scikit-learn, con experimentación en KNN y selección de características.
+
+## Estadísticas
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=TobiasIvanGodoy&theme=github_dark"
+    alt="Lenguajes por repositorio"
+    width="500"
+  />
+</p>
